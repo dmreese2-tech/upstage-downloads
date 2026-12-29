@@ -1,7 +1,24 @@
 # Upstage Systems downloads
 
-Installers for Upstage Systems apps.
+Release files for the Upstage Systems apps that run on a booth computer, served at
+[downloads.upstage.systems](https://downloads.upstage.systems/) by GitHub Pages from this repo.
+Only built release files go here, never app source repos.
 
-- **Prompter server for Windows:** [Upstage-Prompter-Setup-1.1.0.exe](https://github.com/dmreese2-tech/upstage-downloads/raw/main/prompter/Upstage-Prompter-Setup-1.1.0.exe) (SHA-256 `ea3e68aa08e97513debc122e13d2062cf70dd26cb701dedb565874d576ffdd12`). It installs for your Windows account only and includes its own copy of Node.js. It isn't signed yet, so if Windows SmartScreen warns, choose More info, then Run anyway.
+| App | Version | File |
+|---|---|---|
+| CueControl | 1.7.0 | `cuecontrol/CueControl-1.7.0.zip` |
+| Cue Flash | 2.0.0 | `cue-flash/Upstage-Cue-Flash-2.0.0.zip` |
+| Prompter server | 1.1.0 | `prompter/Upstage-Prompter-Setup-1.1.0.exe` (Windows), `prompter/Upstage-Prompter-Server-1.1.0.zip` |
+
+Checksums are in `SHA256SUMS.txt`. The Windows installer isn't signed yet, so if Windows SmartScreen
+warns, choose More info, then Run anyway.
+
+## Adding a new version
+1. Build the release in the app's own repo (CueControl: `npm run package`; Cue Flash: `npm run build:docs`;
+   Prompter: `installer/build.sh`).
+2. Copy the file into its folder here, update its row in `index.html` (version, file name, size),
+   the table above, and run `sha256sum cuecontrol/*.zip cue-flash/*.zip prompter/* > SHA256SUMS.txt`.
+3. Update the download links on the app's own page. Keep old files for a while if anything links to them.
+   Files must stay under 100 MB (GitHub's limit).
 
 The apps themselves are at [apps.upstage.systems](https://apps.upstage.systems/).

@@ -6,7 +6,7 @@ Only built release files go here, never app source repos.
 
 | App | Version | File |
 |---|---|---|
-| CueControl | 1.7.0 | `cuecontrol/CueControl-1.7.0.zip` |
+| CueControl | 1.8.0 | `cuecontrol/CueControl-1.8.0.zip` |
 | Cue Flash | 2.0.0 | `cue-flash/Upstage-Cue-Flash-2.0.0.zip` |
 | Prompter server | 1.1.0 | `prompter/Upstage-Prompter-Setup-1.1.0.exe` (Windows), `prompter/Upstage-Prompter-Server-1.1.0.zip` |
 

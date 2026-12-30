@@ -6,3 +6,5 @@ ea3e68aa08e97513debc122e13d2062cf70dd26cb701dedb565874d576ffdd12  prompter/Upsta
 eb5c1dc22fcee8febbf1a2182a72dab65689e4193eca09ff32aa3f882e8e1570  mix-assist/Mix-Assist-0.1.0.zip
 9bea208395aca81a45e620737d3a7c0e5299047806f6616c253fa75dbef7deb1  mix-assist/Mix-Assist-0.1.1.zip
 ca2f9358cda1d0bcc3b5724a679e98a570fd6e0ff8a359696f7413b5657b31a5  mix-assist/Mix-Assist-0.1.2.zip
+00447a676923dc2086d15302bbbca9a72a03bd7362ac7f212063fb7cf32fef7f  mix-assist/Mix-Assist-0.1.3.zip
+9354e893b14c678eec2c19cbe1341c70116ab61f223af2a0c9dec23d928dad54  mix-assist/Mix-Assist-Setup-0.1.3.exe

@@ -12,5 +12,7 @@ eb5c1dc22fcee8febbf1a2182a72dab65689e4193eca09ff32aa3f882e8e1570  mix-assist/Mix
 ca2f9358cda1d0bcc3b5724a679e98a570fd6e0ff8a359696f7413b5657b31a5  mix-assist/Mix-Assist-0.1.2.zip
 00447a676923dc2086d15302bbbca9a72a03bd7362ac7f212063fb7cf32fef7f  mix-assist/Mix-Assist-0.1.3.zip
 7c8f85d4b47edc926a07a739e76f40a92425deb162bac7b5e2faf15eedf21901  mix-assist/Mix-Assist-1.0.0.zip
+bc0300753ccb136571355b8399414356705a98643027edd19afa7f12337b5370  mix-assist/Mix-Assist-1.0.1.zip
 9354e893b14c678eec2c19cbe1341c70116ab61f223af2a0c9dec23d928dad54  mix-assist/Mix-Assist-Setup-0.1.3.exe
 235d2ae1cb366a267b41a047c1c90c223747d8d8672d4f8878425732cdc028d7  mix-assist/Mix-Assist-Setup-1.0.0.exe
+084565643e68ab18e97e2037cb3a4fbd7c8b7ca62a8771c5f24ce9749d52c7ce  mix-assist/Mix-Assist-Setup-1.0.1.exe

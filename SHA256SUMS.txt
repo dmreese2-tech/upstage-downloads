@@ -1,6 +1,8 @@
 bc5765dc9f9ecf6438214dafa7640a94ed92fbc6e445a527587cdaf9b1e33cef  cuecontrol/CueControl-1.7.0.zip
 5ce64b89ae3d6c1c4f51a52877fbcc8e541e582854b91394fc569127edc3e416  cuecontrol/CueControl-1.8.0.zip
+736b1d945146aed86fbfeab7959bfd1f53fde52ea5666f5b025e35f6f7f24b1e  cue-flash/Cue-Flash-Setup-2.1.0.exe
 2dd7eb4ca42f61c721aae1a654bcbae938d595fa930aa2866e2eb651fa7d3eeb  cue-flash/Upstage-Cue-Flash-2.0.0.zip
+f901ef354e228b67e31943eca6f664a54217653ecf68cfa64f2acbbb29e589ec  cue-flash/Upstage-Cue-Flash-2.1.0.zip
 1a8d7544d8e2f8d6fe06e6c963c25a65f83726f18f6ebff918b1d920826efa8d  prompter/Upstage-Prompter-Server-1.1.0.zip
 d31d9eec3373f637f717a3e0b8dbd38f58af72d54c4b18a7d717fb29449bf358  prompter/Upstage-Prompter-Server-1.2.0.zip
 eace9536602075c1de35a5e7153bcc362fbe583ae63923067ec95cd725b2fa29  prompter/Upstage-Prompter-Server-1.2.1.zip

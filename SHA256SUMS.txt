@@ -3,8 +3,10 @@ bc5765dc9f9ecf6438214dafa7640a94ed92fbc6e445a527587cdaf9b1e33cef  cuecontrol/Cue
 2dd7eb4ca42f61c721aae1a654bcbae938d595fa930aa2866e2eb651fa7d3eeb  cue-flash/Upstage-Cue-Flash-2.0.0.zip
 1a8d7544d8e2f8d6fe06e6c963c25a65f83726f18f6ebff918b1d920826efa8d  prompter/Upstage-Prompter-Server-1.1.0.zip
 d31d9eec3373f637f717a3e0b8dbd38f58af72d54c4b18a7d717fb29449bf358  prompter/Upstage-Prompter-Server-1.2.0.zip
+eace9536602075c1de35a5e7153bcc362fbe583ae63923067ec95cd725b2fa29  prompter/Upstage-Prompter-Server-1.2.1.zip
 ea3e68aa08e97513debc122e13d2062cf70dd26cb701dedb565874d576ffdd12  prompter/Upstage-Prompter-Setup-1.1.0.exe
 6bbab7ffdf9e81301e7ba1890757f6a41a48d0c442777ff6984b80a5e76fbe2f  prompter/Upstage-Prompter-Setup-1.2.0.exe
+a274e47496ccebc3a2f5f7b6032f942f8fc15ba8c526db12d33378845e121991  prompter/Upstage-Prompter-Setup-1.2.1.exe
 eb5c1dc22fcee8febbf1a2182a72dab65689e4193eca09ff32aa3f882e8e1570  mix-assist/Mix-Assist-0.1.0.zip
 9bea208395aca81a45e620737d3a7c0e5299047806f6616c253fa75dbef7deb1  mix-assist/Mix-Assist-0.1.1.zip
 ca2f9358cda1d0bcc3b5724a679e98a570fd6e0ff8a359696f7413b5657b31a5  mix-assist/Mix-Assist-0.1.2.zip

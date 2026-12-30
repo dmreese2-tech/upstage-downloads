@@ -5,3 +5,4 @@ bc5765dc9f9ecf6438214dafa7640a94ed92fbc6e445a527587cdaf9b1e33cef  cuecontrol/Cue
 ea3e68aa08e97513debc122e13d2062cf70dd26cb701dedb565874d576ffdd12  prompter/Upstage-Prompter-Setup-1.1.0.exe
 eb5c1dc22fcee8febbf1a2182a72dab65689e4193eca09ff32aa3f882e8e1570  mix-assist/Mix-Assist-0.1.0.zip
 9bea208395aca81a45e620737d3a7c0e5299047806f6616c253fa75dbef7deb1  mix-assist/Mix-Assist-0.1.1.zip
+ca2f9358cda1d0bcc3b5724a679e98a570fd6e0ff8a359696f7413b5657b31a5  mix-assist/Mix-Assist-0.1.2.zip

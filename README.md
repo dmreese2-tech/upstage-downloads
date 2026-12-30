@@ -9,7 +9,7 @@ Only built release files go here, never app source repos.
 | CueControl | 1.8.0 | `cuecontrol/CueControl-1.8.0.zip` |
 | Cue Flash | 2.0.0 | `cue-flash/Upstage-Cue-Flash-2.0.0.zip` |
 | Prompter server | 1.1.0 | `prompter/Upstage-Prompter-Setup-1.1.0.exe` (Windows), `prompter/Upstage-Prompter-Server-1.1.0.zip` |
-| Mix Assist booth bridge | 0.1.1 | `mix-assist/Mix-Assist-0.1.1.zip` |
+| Mix Assist booth bridge | 0.1.2 | `mix-assist/Mix-Assist-0.1.2.zip` |
 
 Checksums are in `SHA256SUMS.txt`. The Windows installer isn't signed yet, so if Windows SmartScreen
 warns, choose More info, then Run anyway.

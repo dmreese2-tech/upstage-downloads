@@ -6,7 +6,7 @@ Only built release files go here, never app source repos.
 
 | App | Version | File |
 |---|---|---|
-| CueControl | 1.8.1 | `cuecontrol/CueControl-Setup-1.8.1.exe` (Windows), `cuecontrol/CueControl-1.8.1.zip` (1.8.0 and 1.7.0 ZIPs kept) |
+| CueControl | 1.8.2 | `cuecontrol/CueControl-Setup-1.8.2.exe` (Windows), `cuecontrol/CueControl-1.8.2.zip` (1.8.1 installer and ZIP, 1.8.0 and 1.7.0 ZIPs kept) |
 | Cue Flash | 2.1.0 | `cue-flash/Cue-Flash-Setup-2.1.0.exe` (Windows), `cue-flash/Upstage-Cue-Flash-2.1.0.zip` |
 | Prompter server | 1.2.1 | `prompter/Upstage-Prompter-Setup-1.2.1.exe` (Windows), `prompter/Upstage-Prompter-Server-1.2.1.zip` (1.2.0 and 1.1.0 files kept) |
 | Mix Assist booth bridge | 1.0.1 | `mix-assist/Mix-Assist-Setup-1.0.1.exe`, `mix-assist/Mix-Assist-1.0.1.zip` |
